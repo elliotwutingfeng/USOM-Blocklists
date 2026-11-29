@@ -1046,6 +1046,7 @@
 *://*.101-kapindafirsatlar.com/*
 *://*.101-kasimfirsatslar.org/*
 *://*.101-kasimfirsatslr2.org/*
+*://*.101-kasimgece29w.org/*
 *://*.101-kasimozel.com.tr/*
 *://*.101-klimafirsat.com.tr/*
 *://*.101-klimakapinda.com.tr/*
@@ -1264,6 +1265,7 @@
 *://*.101buguncarsamba-kacirma.com/*
 *://*.101campanya.click/*
 *://*.101campanyam.click/*
+*://*.101can-firstgecekasim.org/*
 *://*.101canidrmlers.info/*
 *://*.101carsamb-aksam.com/*
 *://*.101carsamba-aksam.com/*
@@ -10403,6 +10405,7 @@
 *://*.5166.info/*
 *://*.5166kaptikacti.xyz/*
 *://*.516843542.online/*
+*://*.516867200712.cloud/*
 *://*.5169426237609.cloud/*
 *://*.51694725.cloud/*
 *://*.51718141815trk.com.tr/*
@@ -11875,6 +11878,7 @@
 *://*.6x.work/*
 *://*.6xd7k.com/*
 *://*.6xdnikw9rz.com/*
+*://*.6xentavexoriontechnologies.cyou/*
 *://*.6xhxkpcpma.com/*
 *://*.6xq.app/*
 *://*.6y.re/*
@@ -26435,6 +26439,7 @@
 *://*.ake2154639.com/*
 *://*.akebenkesinakiit.top/*
 *://*.akedemi3d.xyz/*
+*://*.akeepleiadfavus.top/*
 *://*.akeirde.com/*
 *://*.akekdfksadkfleler.xyz/*
 *://*.akekimkampanyalari.click/*
@@ -30085,6 +30090,7 @@
 *://*.alisveris-zamani-com-tr.cfd/*
 *://*.alisveris.fun/*
 *://*.alisveris.lol/*
+*://*.alisveris.me/*
 *://*.alisveris.space/*
 *://*.alisveris.top/*
 *://*.alisveris.world/*
@@ -30102,6 +30108,7 @@
 *://*.alisverisbayrami.net/*
 *://*.alisverisbloglari.com/*
 *://*.alisverisbulutu2024.com/*
+*://*.alisverisburada.top/*
 *://*.alisveriscebimdep-tt.com/*
 *://*.alisveriscepte.online/*
 *://*.alisverisceptekapinda.xyz/*
@@ -30432,6 +30439,7 @@
 *://*.alisverme.xyz/*
 *://*.alisversilerimiszdenksa.shop/*
 *://*.alisversimguvenliode.com.tr/*
+*://*.alisversinde.top/*
 *://*.alisversitehaftaninyildizlari.click/*
 *://*.alisversitehaftaninyildizlari.icu/*
 *://*.alisversitehaftaninyildizlari.my/*
@@ -37142,6 +37150,7 @@
 *://*.arzumindirimal499.com/*
 *://*.arzumindirimalw499.com/*
 *://*.arzumindirimkeyfiss.com/*
+*://*.arzumindirimkeyyff.com/*
 *://*.arzumindirimleri.com/*
 *://*.arzumindirimsiznle.store/*
 *://*.arzumindirimszl.com/*
@@ -37160,6 +37169,7 @@
 *://*.arzumsstwtw.com/*
 *://*.arzumstindirimne.com/*
 *://*.arzumstindirimsizinns.com/*
+*://*.arzumstindirimszzl.com/*
 *://*.arzumstindirimwq.com/*
 *://*.arzumstwtwc.com/*
 *://*.arzumtblenn.com/*
@@ -38526,6 +38536,7 @@
 *://*.asxadl12kl3c12jkx1l23x1.lat/*
 *://*.asxajkymegtfsxqlv.org/*
 *://*.asxbase.tk/*
+*://*.asxcasdcsdacxczvte.com.tr/*
 *://*.asxjbjmgonnkfbfdn.net/*
 *://*.asxkdfvjhffhgszepit.net/*
 *://*.asxqx.com/*
@@ -40423,7 +40434,9 @@
 *://*.avsoto.com/*
 *://*.avsotofly.com/*
 *://*.avsotokirala.net/*
+*://*.avsotokirala.online/*
 *://*.avsotokiralama.net/*
+*://*.avsotokiralama.online/*
 *://*.avsotokoc.net/*
 *://*.avsotokockiralama.com/*
 *://*.avsotomobilkirala.com/*
@@ -40438,6 +40451,7 @@
 *://*.avsrentacar.org/*
 *://*.avsrentacarfilo.com/*
 *://*.avsrentacarfilo.net/*
+*://*.avsrentacars.online/*
 *://*.avsrental.com/*
 *://*.avsrental.net/*
 *://*.avsrentalcar.net/*
@@ -46383,6 +46397,7 @@
 *://*.basvurularin.online/*
 *://*.basvurularinadresidenide.biz/*
 *://*.basvurularinadresisri.com/*
+*://*.basvurularinakasimdabaslat.cloud/*
 *://*.basvurularinguvendeonlinesuben.xyz/*
 *://*.basvurularini-iada-bireysel.tk/*
 *://*.basvurulariniaslasman.sbs/*
@@ -46674,6 +46689,7 @@
 *://*.basvurunanindaonaylidenizalbay.xyz/*
 *://*.basvurunayhisli.icu/*
 *://*.basvurunbncntrguncel.online/*
+*://*.basvurunceptesimdi156412.sbs/*
 *://*.basvurunda-onay-tr.xyz/*
 *://*.basvurunda.sbs/*
 *://*.basvurundenizdeonlinealbay.xyz/*
@@ -67047,6 +67063,7 @@
 *://*.boxyarinindunyasi.com/*
 *://*.boxyazfirsatlariburda.com/*
 *://*.boxynow.site/*
+*://*.boy040563.site/*
 *://*.boy241.xyz/*
 *://*.boy95.xyz/*
 *://*.boyacentury.cn/*
@@ -73695,6 +73712,7 @@
 *://*.caladzy.com/*
 *://*.calag.at/*
 *://*.calarpig.com/*
+*://*.calarsaat.best/*
 *://*.calarsaat.casa/*
 *://*.calarsaat.click/*
 *://*.calastool.cfd/*
@@ -78548,6 +78566,7 @@
 *://*.ceyizlife.com/*
 *://*.ceylanogullari.com/*
 *://*.ceylanotoyedekparca.com.tr/*
+*://*.cez0624.site/*
 *://*.ceza-bilgilendirme.com/*
 *://*.ceza-davalarim.xyz/*
 *://*.ceza-davalarimi-goruntule.com/*
@@ -89424,6 +89443,7 @@
 *://*.cuyolmbilde.click/*
 *://*.cuyuiperse.site/*
 *://*.cuyupolise.site/*
+*://*.cuz0405.site/*
 *://*.cuzdan-aks.online/*
 *://*.cuzdan-anahtari.online/*
 *://*.cuzdan-dostu-olanlar-dogru-adresi.top/*
@@ -132267,6 +132287,7 @@
 *://*.fentrov.best/*
 *://*.fenulora.com/*
 *://*.fenulqora.com/*
+*://*.fenvatru.cfd/*
 *://*.fenvefizikdusunceler.xyz/*
 *://*.fenzor.com/*
 *://*.feoleijav.com/*
@@ -136884,6 +136905,8 @@
 *://*.flashaber.live/*
 *://*.flashaber.online/*
 *://*.flashahbersondakika.com/*
+*://*.flashbasvurugiris11653343.sbs/*
+*://*.flashbasvurugiris12352343.sbs/*
 *://*.flashbasvurugiris451203.sbs/*
 *://*.flashbasvurular1254356.sbs/*
 *://*.flashbasvurular89456.sbs/*
@@ -166427,6 +166450,7 @@
 *://*.hemenaracinikirala.com.tr/*
 *://*.hemenaracinikirala.xyz/*
 *://*.hemenarackirala-yolcu360.com/*
+*://*.hemenarackirala.net/*
 *://*.hemenarackirala.online/*
 *://*.hemenarackirala360dan.online/*
 *://*.hemenarackiralama.com/*
@@ -166595,6 +166619,8 @@
 *://*.hemenev2025.com/*
 *://*.hemenevimbasvuru.com/*
 *://*.hemenevlilikdestek.pw/*
+*://*.hemenfilokirala.net/*
+*://*.hemenfilokiralama.net/*
 *://*.hemenfirsatadahilolkacirma.com/*
 *://*.hemenfirsatadahilolunkacirmayin.info/*
 *://*.hemenfirsatci.net/*
@@ -166955,7 +166981,10 @@
 *://*.hemenonlinesosyalkont.com/*
 *://*.hemenonlniislem.net/*
 *://*.hemenotoarackiralama.com/*
+*://*.hemenotokirala.net/*
+*://*.hemenotokiralama.net/*
 *://*.hemenotokiralama.online/*
+*://*.hemenotomobilkiralama.com/*
 *://*.hemenozelbasvurubinnce.tech/*
 *://*.hemenpaket.xyz/*
 *://*.hemenpaketyukle.com/*
@@ -172646,8 +172675,11 @@
 *://*.hizlianindaalisveris.online/*
 *://*.hizlianindaalisveris.xyz/*
 *://*.hizlianlikserilkampanyalarimburada.xyz/*
+*://*.hizliarabakirala.net/*
 *://*.hizliarabakirala.site/*
 *://*.hizliarabakirala.tk/*
+*://*.hizliarabakiralama.com/*
+*://*.hizliarabakiralama.net/*
 *://*.hizliarabakiralama.site/*
 *://*.hizliarabalarkirala.com.tr/*
 *://*.hizliarabalarkirala.xyz/*
@@ -172989,6 +173021,7 @@
 *://*.hizlifaturaode.com/*
 *://*.hizlifaturaode.com.tr/*
 *://*.hizlifilokirala.net/*
+*://*.hizlifilokiralama.net/*
 *://*.hizlifilolar.com/*
 *://*.hizlifilom.com/*
 *://*.hizlifinansyeriniz.xyz/*
@@ -187276,6 +187309,7 @@
 *://*.infosystemsllc.com/*
 *://*.infotelegram.org/*
 *://*.infoterkiinii.xyz/*
+*://*.infotrsk.casa/*
 *://*.infoupdate-it.top/*
 *://*.infoupdatefebruary.com/*
 *://*.infoview.online/*
@@ -206998,6 +207032,7 @@
 *://*.kargomguvende.com/*
 *://*.kargomhizli.com/*
 *://*.kargomhizlikapida.com/*
+*://*.kargomhizlikapimda.com/*
 *://*.kargomnerde.net/*
 *://*.kargomnerede-yurticikargo.com.tr/*
 *://*.kargomnerede.online/*
@@ -213798,9 +213833,13 @@
 *://*.kolayalisverisveriget.com/*
 *://*.kolayalisverisyap.online/*
 *://*.kolayaliverisler.uk/*
+*://*.kolayarabakirala.net/*
+*://*.kolayarabakiralama.net/*
 *://*.kolayarac.com.tr/*
 *://*.kolayarac.net/*
 *://*.kolayarackirala.cloud/*
+*://*.kolayarackirala.net/*
+*://*.kolayarackiralama.net/*
 *://*.kolaybasvur.online/*
 *://*.kolaybasvuru-evdekalsagliginizicincovid.com/*
 *://*.kolaybasvuru.online/*
@@ -213898,6 +213937,7 @@
 *://*.kolayodemeonline.com/*
 *://*.kolayodeyin.com.tr/*
 *://*.kolayotokirala.com/*
+*://*.kolayotokiralama.net/*
 *://*.kolayotokiralama.online/*
 *://*.kolaypaneltr.com/*
 *://*.kolayparakazanci.xyz/*
@@ -216144,6 +216184,7 @@
 *://*.kriptodunya.online/*
 *://*.kriptodunyasi.online/*
 *://*.kriptoefsanesi.net/*
+*://*.kriptoetkinlik.online/*
 *://*.kriptoex.com/*
 *://*.kriptofirsatlarinikacirma.store/*
 *://*.kriptofirsatlarinikacirma.xyz/*
@@ -229986,6 +230027,7 @@
 *://*.meravito.com/*
 *://*.meravix.cyou/*
 *://*.merayona.top/*
+*://*.meraz441.me/*
 *://*.mercades-onlinesiparisler.net/*
 *://*.mercadesbasvuru.online/*
 *://*.mercadesonbasvuru.online/*
@@ -230392,6 +230434,7 @@
 *://*.mersinstar.com/*
 *://*.mersinstar.xyz/*
 *://*.mersinturktelekom.com/*
+*://*.merso070401.site/*
 *://*.mersswa.re.kr/*
 *://*.mert-basaran.com/*
 *://*.mertaltunnss.net/*
@@ -230533,6 +230576,7 @@
 *://*.metabankonline.info/*
 *://*.metabankonlines.info/*
 *://*.metabbvreklam.shop/*
+*://*.metabingundyiz.cfd/*
 *://*.metabluebadgecenter.com/*
 *://*.metabluebadgeq.com/*
 *://*.metabolicbenevolence.top/*
@@ -231257,6 +231301,7 @@
 *://*.mhrndvuilebsladi.cfd/*
 *://*.mhrndvumhsglk.cfd/*
 *://*.mhrnuda.com/*
+*://*.mhrnvdusgklabsla.cfd/*
 *://*.mhroasppnl.shop/*
 *://*.mhrpeewwhs.in/*
 *://*.mhrportal.com/*
@@ -231348,6 +231393,7 @@
 *://*.mhrsrandevuhizmetlerinizonlinebasvuru.com/*
 *://*.mhrsrandevular.com/*
 *://*.mhrsrandevulari.com/*
+*://*.mhrsrandevum-enabiz.online/*
 *://*.mhrsrandevum.net/*
 *://*.mhrsrandevumtr.club/*
 *://*.mhrsrandevumtr.com/*
@@ -239864,6 +239910,7 @@
 *://*.mutluedecekyarinlarburada.xyz/*
 *://*.mutluemeklilik.com/*
 *://*.mutluevim.click/*
+*://*.mutluevmutluaile.mobile/*
 *://*.mutlugelecek.xyz/*
 *://*.mutlugonuller.com/*
 *://*.mutlugonulluler.com/*
@@ -249422,6 +249469,7 @@
 *://*.odeme-aidatbilgisistemi-gov.com/*
 *://*.odeme-aktarim-ekrani.online/*
 *://*.odeme-alani.com/*
+*://*.odeme-birim-10.sbs/*
 *://*.odeme-bnc.net/*
 *://*.odeme-finansbank.ph/*
 *://*.odeme-gecissistemleri.com/*
@@ -257206,6 +257254,7 @@
 *://*.oshirohego.com/*
 *://*.osiblzu.com/*
 *://*.osieofcorizon.fun/*
+*://*.osinigamiyor.cfd/*
 *://*.osintpanel.com.tr/*
 *://*.osintpanel.xyz/*
 *://*.osixmals.com/*
@@ -273578,6 +273627,7 @@
 *://*.ptt-avm-portal.online/*
 *://*.ptt-avm-sale-online.online/*
 *://*.ptt-avm-sepeetim.online/*
+*://*.ptt-avm-sepet-alisveris.com/*
 *://*.ptt-avm-sepet-onayli.com.tr/*
 *://*.ptt-avm-sepet-siparis.online/*
 *://*.ptt-avm-sepetim-aktif.com.tr/*
@@ -279939,6 +279989,7 @@
 *://*.qugjmg.top/*
 *://*.qugyla.com/*
 *://*.qui-consequuntur.com/*
+*://*.quia-voluptatibus-magnam.top/*
 *://*.quialitsuzoxm.shop/*
 *://*.quiantiaj.icu/*
 *://*.quibraxalize.store/*
@@ -298828,6 +298879,7 @@
 *://*.shopinclude.top/*
 *://*.shopingchina.net/*
 *://*.shopinger-tr.online/*
+*://*.shopinger.top/*
 *://*.shopingers.online/*
 *://*.shopingl0laldin.online/*
 *://*.shopingx.store/*
@@ -301373,6 +301425,8 @@
 *://*.simdialdinaldinpazartesitesteresini.xyz/*
 *://*.simdialdiniz1001.online/*
 *://*.simdialdinnet.shop/*
+*://*.simdiarabakiralama.com/*
+*://*.simdiarackiralama.com/*
 *://*.simdiaraclarguvenli.org.tr/*
 *://*.simdiaviskirala.online/*
 *://*.simdiaviskiralama.online/*
@@ -302035,6 +302089,7 @@
 *://*.siparis-ver.com.tr/*
 *://*.siparis-ver.online/*
 *://*.siparis-zamani.com/*
+*://*.siparis.top/*
 *://*.siparis14ocakolustur.cloud/*
 *://*.siparis1erinizbizlerlesepette.com.tr/*
 *://*.siparis1erinizbizlerlesepette.online/*
@@ -302264,6 +302319,7 @@
 *://*.siparisteslimati.com/*
 *://*.siparistnym.online/*
 *://*.siparisurunpay.online/*
+*://*.siparisvar.top/*
 *://*.siparisver-guvenli.com/*
 *://*.siparisver-hemen.com/*
 *://*.siparisver.click/*
@@ -303055,6 +303111,7 @@
 *://*.sizin-sepetiniz.com.tr/*
 *://*.sizin-sepetinizde.com.tr/*
 *://*.sizin-sepetleriniz.com.tr/*
+*://*.sizin-sepette.com.tr/*
 *://*.sizin-siparisleriniz.com/*
 *://*.sizin-yeriniz-bizde-cok-baska-gonlumuzde-merak-etme.xyz/*
 *://*.sizin-yeriniz-bizde-cok-baska.com.tr/*
@@ -331178,6 +331235,7 @@
 *://*.trendcosse.pw/*
 *://*.trendcurrent.online/*
 *://*.trendde-tr.online/*
+*://*.trendde.top/*
 *://*.trenddofficial.com.co/*
 *://*.trenddyol.net/*
 *://*.trendengine.world/*
@@ -331418,6 +331476,7 @@
 *://*.trendyoldolap.net/*
 *://*.trendyoleda.com/*
 *://*.trendyolefsaneindirim.com/*
+*://*.trendyolexpress.cc/*
 *://*.trendyolexpress.online/*
 *://*.trendyolexpresss.com/*
 *://*.trendyolexpresssorguturkey.com/*
@@ -374466,6 +374525,7 @@
 *://*.yereltarimmagazasi.online/*
 *://*.yerenekeneme.net/*
 *://*.yerenemederkeler.online/*
+*://*.yerfilo.com/*
 *://*.yerfins.com/*
 *://*.yerhgsz.com/*
 *://*.yeridsas.sbs/*
