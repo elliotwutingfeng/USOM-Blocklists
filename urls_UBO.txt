@@ -935,6 +935,7 @@
 ||09wp9ze.duckdns.org^$all
 ||09x9p8.duckdns.org^$all
 ||09xf7fx5.duckdns.org^$all
+||09y2wnve3qlikv4p.yzvvb.net^$all
 ||09zlrx63l.duckdns.org^$all
 ||0a0rl.link^$all
 ||0a1016wd4.momooo.click^$all
@@ -14114,6 +14115,7 @@
 ||3juup6ovyk.duckdns.org^$all
 ||3jy4awwy.duckdns.org^$all
 ||3jzr6u5n.tw^$all
+||3k0f77f4nq7qa4a.icu^$all
 ||3k2wud.duckdns.org^$all
 ||3k4sxlz.duckdns.org^$all
 ||3k58sbe.duckdns.org^$all
@@ -21409,6 +21411,7 @@
 ||8-24onlineile.sbs^$all
 ||8-mobil25islemleriniz.sbs^$all
 ||8.tcp.cpolar.top^$all
+||8.www.simplns.xyz^$all
 ||80-000-1ll1l1onay.duckdns.org^$all
 ||80-000onaybasvuru-1l11l.duckdns.org^$all
 ||80-000tl-010-1l1.duckdns.org^$all
@@ -22273,6 +22276,7 @@
 ||89sakdjkxk1l2312z312.sbs^$all
 ||89t8kxn.duckdns.org^$all
 ||89t9rwqzc.duckdns.org^$all
+||89ucw96djpr6lzc.icu^$all
 ||89xcqr.duckdns.org^$all
 ||89yma8r.duckdns.org^$all
 ||89z5fb.duckdns.org^$all
@@ -22795,6 +22799,7 @@
 ||8yeq0l.duckdns.org^$all
 ||8yewk6.duckdns.org^$all
 ||8ygopaggm.duckdns.org^$all
+||8yh2189d.xyz^$all
 ||8yilkutlamalari.com^$all
 ||8yilozelbnnancefirsatlari.net^$all
 ||8yilozelen-bmwkatilimform.com^$all
@@ -25613,6 +25618,7 @@
 ||a101-aldin-aldinn.com^$all
 ||a101-aldinaldin.net^$all
 ||a101-aldinaldin.org^$all
+||a101-aldinaldin.shop^$all
 ||a101-aldinaldin.top^$all
 ||a101-alisveris-online-site.com^$all
 ||a101-alisveris.com^$all
@@ -28161,6 +28167,7 @@
 ||a1o1hazirankampanya.blogspot.com^$all
 ||a1o1hazirankampanyasiiii.duckdns.org^$all
 ||a1o1hemen.com^$all
+||a1o1hftninfrsltriyldizlari.duckdns.org^$all
 ||a1o1hizli.duckdns.org^$all
 ||a1o1hizlialisveris.duckdns.org^$all
 ||a1o1i.net^$all
@@ -28713,7 +28720,12 @@
 ||aa86a52a98162b7d.com^$all
 ||aa87e6e6163f807b6fd9a2d57e9c99f0.com^$all
 ||aa88818818001.duckdns.org^$all
+||aaa.dailyaswuse.site^$all
 ||aaa.gggatat456.com^$all
+||aaa.imline.cc^$all
+||aaa.oceanconservancy.organic^$all
+||aaa.simplns.xyz^$all
+||aaa.wishmeanswish.com^$all
 ||aaa.xxxatat456.com^$all
 ||aaa.xyz^$all
 ||aaa101aaaaa1001aaaa.com^$all
@@ -35321,6 +35333,7 @@
 ||advensigorta.com^$all
 ||adventcalenderdunyam.com^$all
 ||adventcalendertr.com^$all
+||adventcookie.com^$all
 ||adventhansmet.com^$all
 ||adventline.com^$all
 ||adventsales.co.uk^$all
@@ -35379,6 +35392,7 @@
 ||adviserseef.com^$all
 ||advisorflux.com^$all
 ||advisorsmk.com^$all
+||advisorstatistic.sbs^$all
 ||advisory.army-govbd.info^$all
 ||advitya-heights.com^$all
 ||advjaksvdjkdss.com^$all
@@ -43836,6 +43850,7 @@
 ||akyatirim.info^$all
 ||akyatirim.live^$all
 ||akyatirim.online^$all
+||akyatirim.sol.site^$all
 ||akyatirimaktif-inc.com^$all
 ||akyatirimcekilisleridahilnde1.cloud^$all
 ||akyatirimsendekatilhmn.cloud^$all
@@ -45811,10 +45826,12 @@
 ||alisveris-mobil-extra-tr.mobilalisveristr.top^$all
 ||alisveris-mobil-indirim-sepeti-tr.mobilburada.shop^$all
 ||alisveris-mobil-online-ozel.101estras.site^$all
+||alisveris-mobil-ozel-cepte-tr.101lerce.site^$all
 ||alisveris-mobil-sepet-online-siparis.onlinesepet.store^$all
 ||alisveris-mobil-sepet-tr.cebimde.store^$all
 ||alisveris-mobil-tr.online^$all
 ||alisveris-mobil.online^$all
+||alisveris-mobile-ozel-online-tr.101desite.site^$all
 ||alisveris-odeme-tr.sa.com^$all
 ||alisveris-odemesepeti.com^$all
 ||alisveris-odemesi.com^$all
@@ -45835,6 +45852,7 @@
 ||alisveris-pay-guvenli.com^$all
 ||alisveris-pay-secure.com.tr^$all
 ||alisveris-saati-com-tr.cfd^$all
+||alisveris-sadece-online-tr.mobildes101.site^$all
 ||alisveris-sahibinden.com.tr^$all
 ||alisveris-sat.com^$all
 ||alisveris-secure-odeme.com^$all
@@ -53957,10 +53975,12 @@
 ||arcrndvualmasistem.xyz^$all
 ||arcroom.click^$all
 ||arcsadaamuayenee.net^$all
+||arcsafensansdanismanlik.blogspot.com^$all
 ||arcsigorta.site^$all
 ||arcsnyklsnclyzmsd.net^$all
 ||arcsorglama.sa.com^$all
 ||arcsrg.online^$all
+||arcstrwqnsansdanismanlik.blogspot.com^$all
 ||arctech--vn.com^$all
 ||arctereamewrw.net^$all
 ||arcthost.org^$all
@@ -54416,6 +54436,7 @@
 ||aroraorijinalparca.com^$all
 ||aroraorijinalparcalari.com^$all
 ||aroraparca.com^$all
+||aroraparcasatis.com^$all
 ||arorasatis.com^$all
 ||arorasatisnoktasi.com^$all
 ||arorasatisonline.com^$all
@@ -55842,6 +55863,7 @@
 ||asgasdgqwre.sbs^$all
 ||asgasgwqhwqqgrnt.chickenkiller.com^$all
 ||asgasocgentecsgt.duckdns.org^$all
+||asgasras123123.duckdns.org^$all
 ||asgd.olapnaskiyakrotasponarfalyaskarlis.net^$all
 ||asgdashas.art^$all
 ||asgdfiasujfg.click^$all
@@ -55856,6 +55878,7 @@
 ||asghkashlsksamkf.buzz^$all
 ||asgindexasgasfrmesbtpsgts.duckdns.org^$all
 ||asgorabara.buzz^$all
+||asgorsss.dns.army^$all
 ||asgshges.blogspot.com^$all
 ||ashamanmarketing.store^$all
 ||ashamedejection.top^$all
@@ -59446,6 +59469,7 @@
 ||avscarrent.genel-merkez.com.tr^$all
 ||avscarrent.onlinebireysel.com.tr^$all
 ||avscarrental.net^$all
+||avscars.net^$all
 ||avscarsfilo.com^$all
 ||avscarturkey.com^$all
 ||avscarturkey.net^$all
@@ -59560,6 +59584,7 @@
 ||avskiralamakiralama.net^$all
 ||avskiralamamerkezi.com^$all
 ||avskiralamanoktasi.com^$all
+||avskiralamaofisi.com^$all
 ||avskiralamatr.com^$all
 ||avskiralamayeri.com^$all
 ||avskiralik.com^$all
@@ -59635,6 +59660,7 @@
 ||avsskiirala.com^$all
 ||avsturkiye.com^$all
 ||avsturkiyefilo.com^$all
+||avsviprent.com^$all
 ||avsvmcloud.com^$all
 ||avsyanimda.com^$all
 ||avsyaninda.com^$all
@@ -62974,6 +63000,7 @@
 ||baidishenko111.in^$all
 ||baidjadoskkdksfjaow.sbs^$all
 ||baidu-pan.com.cn^$all
+||baidu.dailyaswuse.site^$all
 ||baidu.gddos.com^$all
 ||baidubot.com^$all
 ||baiduccdn1.com^$all
@@ -69260,6 +69287,7 @@
 ||bbayxnlljj.duckdns.org^$all
 ||bbayyramdasiggortahementrafik.com.tr^$all
 ||bbb-dns.biz^$all
+||bbb.dailyaswuse.site^$all
 ||bbb.wordpressau.com^$all
 ||bbb1-9we.pages.dev^$all
 ||bbb2018.zapto.org^$all
@@ -69580,6 +69608,7 @@
 ||bbva666b875ee2916.vercel.app^$all
 ||bbva686ff.duckdns.org^$all
 ||bbvaaahizligiriiis4421.top^$all
+||bbvaaast.shop^$all
 ||bbvaaguvencsburdasendegel85.click^$all
 ||bbvabank.org^$all
 ||bbvabanktransfer.com^$all
@@ -72729,6 +72758,7 @@
 ||bgiyz22.duckdns.org^$all
 ||bgjuknsx.com^$all
 ||bgkfnx.com^$all
+||bgkt.net^$all
 ||bgkurumsalgiris-hemenalbasvur.com^$all
 ||bgleak.site^$all
 ||bgleotmbrkhpdr.sbs^$all
@@ -73753,6 +73783,7 @@
 ||biletpegasus.ru^$all
 ||biletprivet.com^$all
 ||biletsitenizallma.site^$all
+||biletsorgulama.web.app^$all
 ||biletwixe.net^$all
 ||bilfenhasereilaclamasigolgeci.site^$all
 ||bilfesvakfi.com^$all
@@ -94741,6 +94772,7 @@
 ||buildnoria.space^$all
 ||buildoc.co.jp^$all
 ||buildstorepro.com^$all
+||buildthekingdoms.com^$all
 ||buildthenations.info^$all
 ||buildviet.info^$all
 ||buildvogue.top^$all
@@ -96273,6 +96305,7 @@
 ||butunumutlarimibendenaldin.sbs^$all
 ||butunurunlerdekikampanyafirsati.cfd^$all
 ||buucuncu.sbs^$all
+||buud.top^$all
 ||buugunburadan.shop^$all
 ||buuncanlidersvarmi11.com^$all
 ||buunun-icin-variz.shop^$all
@@ -96583,6 +96616,7 @@
 ||bv1icceeellli.com^$all
 ||bv1mhjcl.ml^$all
 ||bv1znmnb.ml^$all
+||bv3.fiveice.shop^$all
 ||bv4iskyj7.duckdns.org^$all
 ||bv5en7.duckdns.org^$all
 ||bv97sd.duckdns.org^$all
@@ -98213,7 +98247,9 @@
 ||c2.fvbonk.buzz^$all
 ||c2.installscenter.com^$all
 ||c2.ios.catcoinglobal.top^$all
+||c2.ios116.eu.cc^$all
 ||c2.ios8get.com^$all
+||c2.kuihuakeji.top^$all
 ||c2.rplix.cc^$all
 ||c2.saintpetersburgresident.ru^$all
 ||c2.shopreviewt.top^$all
@@ -98222,6 +98258,7 @@
 ||c2.tralalarkefe.com^$all
 ||c2.vpnhub.it.com^$all
 ||c2.wesszaoopepekudo.tech^$all
+||c2.wisecieaner.com^$all
 ||c203dec1.h6tnbgy.com.cn^$all
 ||c213x13134.great-site.net^$all
 ||c21minger.com^$all
@@ -99771,6 +99808,7 @@
 ||caodaydungso.ddns.net^$all
 ||caodemee.22web.org^$all
 ||caoliao.co^$all
+||caomei.bar^$all
 ||caonima-gannima.ddns.net^$all
 ||caos23.ddns.net^$all
 ||caowo0.ddns.net^$all
@@ -101006,6 +101044,7 @@
 ||carsigortam.site^$all
 ||carsigortan.site^$all
 ||carsikazan.name.tr^$all
+||carsim-avm-magaza.mysticgrebe514.chatgpt.site^$all
 ||carslamla.com^$all
 ||carsmba-gunleri-ozell.xyz^$all
 ||carsmbamrkt327.com^$all
@@ -101785,6 +101824,10 @@
 ||ccbasvuruglobalsrvsak42.com^$all
 ||ccbfkvmnvvdx.website^$all
 ||ccboss.ddns.net^$all
+||ccc.dailyaswuse.site^$all
+||ccc.imline.cc^$all
+||ccc.oceanconservancy.organic^$all
+||ccc.wishmeanswish.com^$all
 ||ccc01.ddns.net^$all
 ||ccc1ccc.ddns.net^$all
 ||ccc232131x213.duckdns.org^$all
@@ -102464,6 +102507,7 @@
 ||cedarbloom.store^$all
 ||cedarchesttrading.com^$all
 ||cedarcreeklabradoodles.com^$all
+||cedardock.live^$all
 ||cedarfalls.hopto.org^$all
 ||cedarfallsrealtor.com^$all
 ||cedarfenatlas.info^$all
@@ -105371,6 +105415,7 @@
 ||chancellorblush.top^$all
 ||chancellorrust.top^$all
 ||chanceright.top^$all
+||chancespark.biz^$all
 ||chancetempo.top^$all
 ||chancetowin.quezknal.net^$all
 ||chancypet.system-crm.com^$all
@@ -106635,6 +106680,7 @@
 ||cicekburada.co^$all
 ||cicekburada.store^$all
 ||cicekburda.com^$all
+||cicekci-riza.b-cdn.net^$all
 ||cicekci.xyz^$all
 ||cicekcidukkani.b-cdn.net^$all
 ||cicekcidunyasi.duckdns.org^$all
@@ -106858,6 +106904,7 @@
 ||ciftcidestek.cfd^$all
 ||ciftcidestek.xyz^$all
 ||ciftcidostu.cfd^$all
+||ciftcifirsatlariyudumda.loseyourip.com^$all
 ||ciftcikredisiii.net^$all
 ||ciftcilerdestek.shop^$all
 ||ciftcileretraktorzraatden.duckdns.org^$all
@@ -107920,6 +107967,8 @@
 ||civita7.no-ip.biz^$all
 ||civita8.no-ip.biz^$all
 ||civita9.no-ip.biz^$all
+||civitasglobalinsight.com^$all
+||civitasglobalinsighte.com^$all
 ||civitasium.com^$all
 ||civl.duckdns.org^$all
 ||ciwadz.bigdatafuturedev.buzz^$all
@@ -108669,6 +108718,7 @@
 ||client-amazon.serveirc.com^$all
 ||client-service-help-center.com^$all
 ||client-services.shop^$all
+||client.8yh2189d.xyz^$all
 ||client.cloudocs.space^$all
 ||client.googleapis.online^$all
 ||client.iceglobalmarket.com^$all
@@ -109074,6 +109124,7 @@
 ||cloudcare.duckdns.org^$all
 ||cloudcat.ddns.net^$all
 ||cloudcenter.top^$all
+||cloudcenterm.homes^$all
 ||cloudchat-dl.com^$all
 ||cloudchecker.com.tr^$all
 ||cloudclinic.ai^$all
@@ -117343,6 +117394,7 @@
 ||csnaver.com^$all
 ||csndglcnkubnlaridhablmzsn.digital^$all
 ||csndjsabak-ansbsn-indirm.cyou^$all
+||csnew.8848global.cc.cd^$all
 ||csnisf.cc^$all
 ||csnv19.com^$all
 ||csnwlanfzv.duckdns.org^$all
@@ -119553,6 +119605,7 @@
 ||d.wanyouxi7.com^$all
 ||d.windowsupdatesupport.link^$all
 ||d.wupdomain.com^$all
+||d.www.buildthekingdoms.com^$all
 ||d001.ddns.net^$all
 ||d015irn5.duckdns.org^$all
 ||d02120212z.duckdns.org^$all
@@ -120124,6 +120177,7 @@
 ||daily.ekonomiportali.online^$all
 ||daily.getfreshdata.com^$all
 ||dailyaddiction.top^$all
+||dailyaswuse.site^$all
 ||dailybasketport.shop^$all
 ||dailybasketway.shop^$all
 ||dailybeacononline.online^$all
@@ -121866,6 +121920,7 @@
 ||de1.hanzy.space^$all
 ||de10011.ddns.net^$all
 ||de22ve.duckdns.org^$all
+||de26y4jg1.mydomain2026.xyz^$all
 ||de3g3f.duckdns.org^$all
 ||de6di4r.duckdns.org^$all
 ||de88oh.duckdns.org^$all
@@ -130916,6 +130971,7 @@
 ||df-apartment.coinbase-com.info^$all
 ||df-deniz-yeni-yil.net^$all
 ||df.dvdstoreshopper.org^$all
+||df.fs11111.xyz^$all
 ||df07cd5faed4.com^$all
 ||df1.kamalak.at^$all
 ||df1b8j2iwbl33n.life^$all
@@ -131261,6 +131317,7 @@
 ||dhgdhgjid.my.id^$all
 ||dhgm-dot-meb-dot-gov-dot-tr.gateway.web.tr^$all
 ||dhgsd-rgrtbgd-grtgtf.space^$all
+||dhhe.net^$all
 ||dhhj.duckdns.org^$all
 ||dhhlllde.cfd^$all
 ||dhhlllde.sbs^$all
@@ -134759,6 +134816,7 @@
 ||dl.ddu.software^$all
 ||dl.downloadly.ir^$all
 ||dl.evsahibibasvuru.com^$all
+||dl.hb6ywyh5v6jmlfw.icu^$all
 ||dl.kasperskyupdates.com^$all
 ||dl.kcc.com.kw^$all
 ||dl.love-network.cc^$all
@@ -135701,6 +135759,7 @@
 ||document-share.live^$all
 ||document-sharing.online^$all
 ||document-view.live^$all
+||document.precisionediting.online^$all
 ||document.support-recoverycustomers.services^$all
 ||documentapproved.click^$all
 ||documentarydodge.top^$all
@@ -135744,6 +135803,7 @@
 ||documents.hopto.org^$all
 ||documents.mobile-messengerplus.network^$all
 ||documents.rescloudofficeshareddrive365.com^$all
+||documents.un.precisionediting.online^$all
 ||documentsecsolution.com^$all
 ||documentsfilesharing.cloud^$all
 ||documentsg.hopto.org^$all
@@ -137563,6 +137623,7 @@
 ||downloads-windows-app.com^$all
 ||downloads-windows-apps.com^$all
 ||downloads.flashplayerup.com^$all
+||downloads.longtermwinds.com^$all
 ||downloads.softupdate-online.top^$all
 ||downloads.trendav.vip^$all
 ||downloadsbeta.com^$all
@@ -145388,6 +145449,7 @@
 ||e-sbimcell.net^$all
 ||e-sbimcells.net^$all
 ||e-sbm-ortak-veri-modeli-dogrulama-360.netlify.app^$all
+||e-sbm.online^$all
 ||e-sbm.org^$all
 ||e-scapes.ltd^$all
 ||e-scrverqi.net^$all
@@ -157145,6 +157207,7 @@
 ||en-yeni-market-kampanyalari.cfd^$all
 ||en.aralikyilsonubasvurulari-prokampanyasi.com^$all
 ||en.av4.xyz.gohiding.com^$all
+||en.cibercuba.buildthekingdoms.com^$all
 ||en.eredirected.xyz^$all
 ||en.login.amazon.manage-summary.coronacongorna.com^$all
 ||en.mcafee-service.us.com^$all
@@ -159158,6 +159221,7 @@
 ||enuygunarabakiralama.com^$all
 ||enuygunarabakiralama.com.tr^$all
 ||enuygunarabakiralama.xyz^$all
+||enuygunarac.net^$all
 ||enuygunaracinikirala.com^$all
 ||enuygunarackirala.com.tr^$all
 ||enuygunarackirala.rest^$all
@@ -175178,6 +175242,7 @@
 ||fiveapp.xyz^$all
 ||fivebit.io^$all
 ||fivehubs.store^$all
+||fiveice.shop^$all
 ||fiveinrow.com^$all
 ||fivelabs.site^$all
 ||fivelabs.store^$all
@@ -177825,6 +177890,7 @@
 ||frankiechristensen487.xyz^$all
 ||frankkerner.com^$all
 ||frankkystein.art^$all
+||franknews.imline.cc^$all
 ||franknotoriety.top^$all
 ||franko.club^$all
 ||frankooxyz2.ddns.net^$all
@@ -178836,6 +178902,7 @@
 ||fs.vjddg.icu^$all
 ||fs.zvdeasa.icu^$all
 ||fs0btz6mp.duckdns.org^$all
+||fs11111.xyz^$all
 ||fs12n4.sendspace.com^$all
 ||fs13n5.sendspace.com^$all
 ||fs1ktu78k.duckdns.org^$all
@@ -184977,6 +185044,8 @@
 ||gb.intbnv.com^$all
 ||gb0vpg.duckdns.org^$all
 ||gb254s6o.ru^$all
+||gb26y4jp1.mydomain2026.xyz^$all
+||gb26y4jp2.mydomain2026.xyz^$all
 ||gb2pe8g.duckdns.org^$all
 ||gb4zvcdv.duckdns.org^$all
 ||gb6gmkra.duckdns.org^$all
@@ -186972,6 +187041,7 @@
 ||gercek-seyleri-yakalaa.com^$all
 ||gercekalisveris.online^$all
 ||gercekbutik.fun^$all
+||gercekcicek.com^$all
 ||gercekdiploma.com^$all
 ||gercekformdesteknakdihibeleri.co.vu^$all
 ||gercekindiriminsongunuonline.com^$all
@@ -191178,6 +191248,8 @@
 ||glfmgklf55fg.top^$all
 ||glfrstbgn.shop^$all
 ||glgbc-pttavm.is-best.net^$all
+||glginsights.precisionediting.dailyaswuse.site^$all
+||glginsights.precisionediting.online^$all
 ||glgt1.xyz^$all
 ||glhftc1brdakcm0z1sn.com^$all
 ||glhgxsyujle.net^$all
@@ -209157,6 +209229,7 @@
 ||hb06.top^$all
 ||hb1rdakcmz0frstlar1.com^$all
 ||hb5e3j.duckdns.org^$all
+||hb6ywyh5v6jmlfw.icu^$all
 ||hb7wlxq6.duckdns.org^$all
 ||hb81cq326.duckdns.org^$all
 ||hb8chesid4.hopto.org^$all
@@ -218050,6 +218123,7 @@
 ||hissekarturk.com^$all
 ||hisseler-yatirim.com.tr^$all
 ||hissen.sambal.web.id^$all
+||hissepaylasim.biz^$all
 ||hissepetrol-tr.com^$all
 ||hisseplatform-tr.com^$all
 ||hissesepetim.com^$all
@@ -221414,6 +221488,8 @@
 ||hk.myshujuku.com^$all
 ||hk1433.zapto.org^$all
 ||hk2.hjkgghjj.com^$all
+||hk26y1jxb.mydomain2026.xyz^$all
+||hk26y1jxb2.mydomain2026.xyz^$all
 ||hk2okm.duckdns.org^$all
 ||hk3000.ddns.net^$all
 ||hk32iiom.duckdns.org^$all
@@ -221464,6 +221540,7 @@
 ||hkjvvutlkcbj.xyz^$all
 ||hkkepink.com^$all
 ||hkkfhkdkm.shop^$all
+||hkkh2026.mydomain2026.xyz^$all
 ||hkkihfduba.duckdns.org^$all
 ||hkkkysxxr.com^$all
 ||hkklyrtrasmtrmm.com^$all
@@ -221508,6 +221585,7 @@
 ||hkspynet.ddns.net^$all
 ||hkstrkykyyrrrmm.com^$all
 ||hkstrllasrtrrmm.com^$all
+||hktest1.mydomain2026.xyz^$all
 ||hktopjgru.duckdns.org^$all
 ||hkukburoodemeleriniz.com^$all
 ||hkukud123ncs.info^$all
@@ -225744,8 +225822,10 @@
 ||hurriyet-tr.today^$all
 ||hurriyet.carrd.co^$all
 ||hurriyet.finance^$all
+||hurriyet.oceanconservancy.organic^$all
 ||hurriyet.online^$all
 ||hurriyet.pics^$all
+||hurriyet.precisionediting.online^$all
 ||hurriyet.us^$all
 ||hurriyet.wiki^$all
 ||hurriyet24news.com^$all
@@ -230292,6 +230372,7 @@
 ||idkd5sts2.duckdns.org^$all
 ||idkfcn.com^$all
 ||idkff7m1lac3g.biz^$all
+||idkh2026.mydomain2026.xyz^$all
 ||idkman444.ddns.net^$all
 ||idkwhatimdoing.ddns.net^$all
 ||idkwhattodo.hopto.org^$all
@@ -233338,6 +233419,7 @@
 ||im-basvuru-portal.online^$all
 ||im-basvurum-portal.online^$all
 ||im-perial.com^$all
+||im.3k0f77f4nq7qa4a.icu^$all
 ||im.dev^$all
 ||im.douwen.me^$all
 ||im.evsahibibasvuru.com^$all
@@ -233542,6 +233624,9 @@
 ||imkart-yukleme.blogspot.com^$all
 ||imkartizmir.com^$all
 ||imkp1kyi.duckdns.org^$all
+||imline.cc^$all
+||imline.com.simplns.xyz^$all
+||imline.precisionediting.online^$all
 ||imlol71.ddns.net^$all
 ||imlol721.ddns.net^$all
 ||imlol74.ddns.net^$all
@@ -233876,6 +233961,12 @@
 ||in.statefinancebank.com^$all
 ||in0f165l.duckdns.org^$all
 ||in1-sec0.duckdns.org^$all
+||in26y1jxb.mydomain2026.xyz^$all
+||in26y1jxb2.mydomain2026.xyz^$all
+||in26y1jxb3.mydomain2026.xyz^$all
+||in26y1jxb4.mydomain2026.xyz^$all
+||in26y4jp1.youdao.space^$all
+||in26y4jp2.youdao.space^$all
 ||in274728.com^$all
 ||in32hbccw.oneconcord.net^$all
 ||in3721918.com^$all
@@ -240011,6 +240102,7 @@
 ||ios.test^$all
 ||ios.vdvd2026.com^$all
 ||ios.yunmeng999.store^$all
+||ios18.caomei.bar^$all
 ||ios26.crowdsec.site^$all
 ||ios33.crowdsec.site^$all
 ||ios99.crowdsec.site^$all
@@ -251142,6 +251234,7 @@
 ||javascript.zapto.org^$all
 ||javascriptdev.net^$all
 ||javascriptnumber.com^$all
+||javascriptt.com^$all
 ||javaupdate.co^$all
 ||javaupdate.hopto.org^$all
 ||javaupdator.com^$all
@@ -251258,6 +251351,7 @@
 ||jbltp.ddns.net^$all
 ||jbmkdz.com^$all
 ||jbmnx.com^$all
+||jbnggovh06njlfv.icu^$all
 ||jbnughiuyn.duckdns.org^$all
 ||jbnvwpxokk.duckdns.org^$all
 ||jbnwvs.com^$all
@@ -252981,6 +253075,11 @@
 ||jp.uubmi.com^$all
 ||jp.videoyyy.com^$all
 ||jp1y36.it2ua.com^$all
+||jp26y4jg1.mydomain2026.xyz^$all
+||jp26y4jg2.mydomain2026.xyz^$all
+||jp26y4jg2.youdao.space^$all
+||jp26y4jp.youdao.space^$all
+||jp26y4jp1.mydomain2026.xyz^$all
 ||jp2win.quest^$all
 ||jp3s7go.duckdns.org^$all
 ||jp3u3d.duckdns.org^$all
@@ -253015,6 +253114,8 @@
 ||jpjnp7n21.duckdns.org^$all
 ||jpjpz1.cc^$all
 ||jpjpz1.top^$all
+||jpkh2026.mydomain2026.xyz^$all
+||jpkh2026.yydshell.lat^$all
 ||jpmchase.duckdns.org^$all
 ||jpmchsaccverif.hopto.org^$all
 ||jpmobilesecured01.ddns.net^$all
@@ -254565,6 +254666,7 @@
 ||k7nlj98h.forms.app^$all
 ||k7omfssid.duckdns.org^$all
 ||k7qgstpns.storage.googleapis.com^$all
+||k7r2m9x4.com^$all
 ||k7tgu.com^$all
 ||k7tsadhasdhahsdhashdhashd.site^$all
 ||k7uoc7.duckdns.org^$all
@@ -259062,6 +259164,7 @@
 ||kapidaaldinaldin2026.org^$all
 ||kapidaaronlinekirala.com.tr^$all
 ||kapidaavisonline.epizy.com^$all
+||kapidacicek.net^$all
 ||kapidadevgunler.com.tr^$all
 ||kapidadevgunler.shop^$all
 ||kapidadevgunlergeldi.shop^$all
@@ -263945,6 +264048,7 @@
 ||ket.sm188daftar.mom^$all
 ||ket583232.shop^$all
 ||ketamin.jednoduse.cz^$all
+||ketatolaras.dns.army^$all
 ||ketcapmayonez.surf^$all
 ||ketceetar.com^$all
 ||ketch.wavewatcherhealth.com^$all
@@ -267179,6 +267283,7 @@
 ||klikterbaruxx.duckdns.org^$all
 ||kliktshirts.com^$all
 ||klikuntuklogin.zapto.org^$all
+||klil.top^$all
 ||klima-firsat-haziran-sokta.com.tr^$all
 ||klima-firsat-haziranda.com.tr^$all
 ||klima-firsat.duckdns.org^$all
@@ -269249,6 +269354,7 @@
 ||kocotomonlineodeme.com^$all
 ||kocotorent.com^$all
 ||kocotorent.net^$all
+||kocotorentcar.com^$all
 ||kocotorentcars.com^$all
 ||kocotorezervasyon.com^$all
 ||kocotorezervasyon.net^$all
@@ -269522,6 +269628,7 @@
 ||kolaycaidat1.online^$all
 ||kolaycampya.click^$all
 ||kolaycaodeme.com^$all
+||kolaycarskirala.com.tr^$all
 ||kolaycasindiclick.store^$all
 ||kolaycasnedlkdmkdlrlr.duckdns.org^$all
 ||kolaycisiqorta.com.tr^$all
@@ -269618,6 +269725,7 @@
 ||kolayotokiralama.net^$all
 ||kolayotokiralama.online^$all
 ||kolayotomotivfilo.com^$all
+||kolayotomotivkiralama.com.tr^$all
 ||kolayotorentacar.net^$all
 ||kolayotorentacar.online^$all
 ||kolaypaneltr.com^$all
@@ -270294,6 +270402,7 @@
 ||kooparfiftarmmrkel.blogdns.org^$all
 ||koopazar.com^$all
 ||koopcepte.net.tr^$all
+||koopcepte.org.tr^$all
 ||koopera-afmarketlnd.dynathome.net^$all
 ||kooperamtfmarket.dnsalias.com^$all
 ||kooperamtfmarkettd.blogdns.com^$all
@@ -271020,7 +271129,11 @@
 ||kr-paribu.com^$all
 ||kr1s.ru^$all
 ||kr1tgjcx5g07q.duckdns.org^$all
+||kr2026y4j.mydomain2026.xyz^$all
+||kr2026y4jp2.youdao.space^$all
 ||kr20at.net^$all
+||kr26y1jxb.mydomain2026.xyz^$all
+||kr26y1jxb2.mydomain2026.xyz^$all
 ||kr2f.blogspot.com^$all
 ||kr32g7im4.duckdns.org^$all
 ||kr4.xyz^$all
@@ -273187,6 +273300,7 @@
 ||kuhnyg.com^$all
 ||kuhugug-redesede.lol^$all
 ||kuicksy.in^$all
+||kuihuakeji.top^$all
 ||kuikfyttsrjjahj.ru^$all
 ||kuinnlogon.webflow.io^$all
 ||kuiveytturk.com^$all
@@ -280959,6 +281073,7 @@
 ||longstop.club^$all
 ||longsubordination.top^$all
 ||longterm-short.ddns.net^$all
+||longtermwinds.com^$all
 ||longtester.com^$all
 ||longturksword.top^$all
 ||longvanceramics.com.vn^$all
@@ -282315,6 +282430,7 @@
 ||lulitagood544305gw10tr7g.workers.dev^$all
 ||lulohada.online^$all
 ||lulquid.xyz^$all
+||lulu331.site^$all
 ||lululemonturkiye.com.tr^$all
 ||lulunotescompany.com^$all
 ||lulzpanel.ddns.net^$all
@@ -283877,6 +283993,7 @@
 ||m1-t1.zapto.org^$all
 ||m1.uptime66.com^$all
 ||m1112929211.cloud^$all
+||m1234.icu^$all
 ||m141231444.cloud^$all
 ||m15-caixabank.ddns.net^$all
 ||m155polisi.online^$all
@@ -285568,6 +285685,7 @@
 ||mailcontact.top^$all
 ||mailcontent.top^$all
 ||mailcookie.top^$all
+||mailcookies.net^$all
 ||mailcourage.top^$all
 ||mailcub.top^$all
 ||maildefend.top^$all
@@ -290422,6 +290540,7 @@
 ||media.phim.pw^$all
 ||media.vietnamflash.com^$all
 ||media.wtf^$all
+||media.www.buildthekingdoms.com^$all
 ||mediaamaarkt.online^$all
 ||mediaamarkt.com^$all
 ||mediaamarkt.online^$all
@@ -290679,6 +290798,7 @@
 ||meet.google.us07host.com^$all
 ||meet.google.web-join.com^$all
 ||meet.google.webjoining.com^$all
+||meet.parallel2026.space^$all
 ||meet.selinicapital.xyz^$all
 ||meet.servebbs.org^$all
 ||meet.ubi-safemeeting.online^$all
@@ -291597,6 +291717,7 @@
 ||merhabakcarkapms.online^$all
 ||merhabakent.org^$all
 ||merhabastory.com^$all
+||merhabcv.giize.com^$all
 ||merhametdolusu.com^$all
 ||merhametsizlerdiyari.xyz^$all
 ||merhgla.info^$all
@@ -294117,6 +294238,8 @@
 ||migros-stanley.hasmwasd.click^$all
 ||migros-tr.club^$all
 ||migros-tr.com^$all
+||migros-yilbasi.ddns.net^$all
+||migros-yilbasiozel.myddns.me^$all
 ||migros.bounceme.net^$all
 ||migros.cc^$all
 ||migros.ekstra.pro^$all
@@ -294157,6 +294280,7 @@
 ||migrosn1onlin-devcmua-kanpnyalarnztyv734.b-cdn.net^$all
 ||migrosonline.bounceme.net^$all
 ||migrosonlinekampanya.xyz^$all
+||migrosossanalmarket.duckdns.org^$all
 ||migrossaanallmarketim.com^$all
 ||migrossanalmarket.shop^$all
 ||migrossanalmarketim.net^$all
@@ -294621,6 +294745,7 @@
 ||minewardrobe.top^$all
 ||minewave.info^$all
 ||minexmr.com^$all
+||minez.me^$all
 ||minfin.msk.ru^$all
 ||minfintymexbr.geekgalaxy.com^$all
 ||ming.chujong.com^$all
@@ -296178,6 +296303,7 @@
 ||mobil-alisveris-internete-ozel-tr.mooo.com^$all
 ||mobil-alisveris-marketi.online^$all
 ||mobil-alisveris-online-extra-tr.101onlines.site^$all
+||mobil-alisveris-online-tr.s101cs.site^$all
 ||mobil-alisveris-sepeti-tr.alisverissepeti.store^$all
 ||mobil-alisveris-sepetim.pc.ci^$all
 ||mobil-alisveris.com^$all
@@ -298536,6 +298662,7 @@
 ||mobilservis-1.sbs^$all
 ||mobilservis-15.com^$all
 ||mobilservis-34.sbs^$all
+||mobilservis-38.sbs^$all
 ||mobilservis-4.com^$all
 ||mobilservis-43.sbs^$all
 ||mobilservis-44.sbs^$all
@@ -304737,6 +304864,7 @@
 ||my1story.xyz^$all
 ||my1stpandorabox.website^$all
 ||my1workforce.ddns.net^$all
+||my26y4jp1.mydomain2026.xyz^$all
 ||my2apcianosefoc.hopto.org^$all
 ||my2cloudlive.com^$all
 ||my333bwy.com^$all
@@ -304948,6 +305076,7 @@
 ||mydofiles.com^$all
 ||mydomain1442.ddns.net^$all
 ||mydomain1609.com^$all
+||mydomain2026.xyz^$all
 ||mydomain913136.com^$all
 ||mydomainsbnbcekk2022.ml^$all
 ||mydomainxyz.xyz^$all
@@ -305606,6 +305735,7 @@
 ||mytele18.duckdns.org^$all
 ||mytelebtokal.hopto.org^$all
 ||mytemp.website^$all
+||mytest1.mydomain2026.xyz^$all
 ||mytestdomain3122021.duckdns.org^$all
 ||mytester.duckdns.org^$all
 ||mytesthgzs.com^$all
@@ -306964,6 +307094,7 @@
 ||navhsfgsadfas1.lat^$all
 ||navhsfgsadfas1.xyz^$all
 ||navi-happy.ink^$all
+||navi.ly^$all
 ||naviakavtnvs.net^$all
 ||navicatadvvr.com^$all
 ||navicheck.xyz^$all
@@ -310047,6 +310178,7 @@
 ||nfmtmt.top^$all
 ||nfnbghufoe.blogspot.com^$all
 ||nfnchxsza.com^$all
+||nfoio.net^$all
 ||nfqerbojgw.duckdns.org^$all
 ||nfrwxr.duckdns.org^$all
 ||nfsadshusranwr.net^$all
@@ -312424,6 +312556,7 @@
 ||northernakin.top^$all
 ||northernavenue.info^$all
 ||northernelaborate.top^$all
+||northernirelandvvorld.com^$all
 ||northernmalice.top^$all
 ||northewsd.site^$all
 ||northfaceblackfriday.shop^$all
@@ -316937,6 +317070,8 @@
 ||oceanamong.top^$all
 ||oceancaravan.top^$all
 ||oceancharter.boats^$all
+||oceanconservancy.oceanconservancy.organic^$all
+||oceanconservancy.organic^$all
 ||oceane-crooks.pserver.ru^$all
 ||oceanescape.surf^$all
 ||oceanfame.top^$all
@@ -321629,6 +321764,7 @@
 ||online-sepetiniz-guvende-25.sbs^$all
 ||online-sepetiniz-guvende-35.sbs^$all
 ||online-sepetiniz-guvende-40.sbs^$all
+||online-sepetiniz-guvende-55.sbs^$all
 ||online-sepette.com.tr^$all
 ||online-septler-aktif.pro^$all
 ||online-servis-hizmeti.com^$all
@@ -323265,6 +323401,7 @@
 ||onlineinformation.zapto.org^$all
 ||onlineinidirimgunleri.com^$all
 ||onlineinidirimhaftasi.com^$all
+||onlineinsightpro.com^$all
 ||onlineinsubeqnbfinans.com^$all
 ||onlineinternet-basvurusu.net^$all
 ||onlineinternet-yapikredi.com^$all
@@ -325977,6 +326114,7 @@
 ||order-9362.click^$all
 ||order.50perfume.ru^$all
 ||order.buyanemostatonline.com^$all
+||order3194.shop^$all
 ||orderapiserver.info^$all
 ||orderassume.top^$all
 ||ordercheck.online^$all
@@ -326053,6 +326191,7 @@
 ||orevuc.com^$all
 ||orfeum.hu^$all
 ||orfinkredi.com^$all
+||orfinkredi.net^$all
 ||orflhkyuw.duckdns.org^$all
 ||orfrhl.duckdns.org^$all
 ||orftifubf.duckdns.org^$all
@@ -328835,6 +328974,7 @@
 ||ozexlgun-vmtyqsl-zpwun-rba.click^$all
 ||ozf4ni.duckdns.org^$all
 ||ozfadpkmc.com^$all
+||ozfilo.com^$all
 ||ozgalaksim.online^$all
 ||ozgarion.org^$all
 ||ozgefilmyapimgovtr.net^$all
@@ -329209,6 +329349,7 @@
 ||p.shadow-mods.net^$all
 ||p0.lpjulidny7.com^$all
 ||p0.r11n53.info^$all
+||p001.pw^$all
 ||p01xacncnfmtnrcvy.zapto.org^$all
 ||p02n.yk6zh.com^$all
 ||p04i77a.xdk8ax.cn^$all
@@ -329231,7 +329372,9 @@
 ||p0wbc3th.duckdns.org^$all
 ||p0wz.xyz^$all
 ||p0yynup3m.duckdns.org^$all
+||p1.aaa.dailyaswuse.site^$all
 ||p1.feefreepool.net^$all
+||p1.www.dailyaswuse.site^$all
 ||p103h5q5j.duckdns.org^$all
 ||p10akademi.com.84-54-14-75.cprapid.com^$all
 ||p111-3212321.cloud^$all
@@ -329330,6 +329473,8 @@
 ||p3w9z6c1r8t2.lol^$all
 ||p3wo9uo9.duckdns.org^$all
 ||p3z4woirb.duckdns.org^$all
+||p4.aaa.dailyaswuse.site^$all
+||p4.bbb.dailyaswuse.site^$all
 ||p4.lpjulidny7.com^$all
 ||p4107wu.duckdns.org^$all
 ||p494tm.duckdns.org^$all
@@ -331390,6 +331535,7 @@
 ||panelcik.us^$all
 ||panelcik.xyz^$all
 ||panelciler-1.xyz^$all
+||panelciler-2.xyz^$all
 ||panelciler.xyz^$all
 ||panelconviction.top^$all
 ||paneldata.net^$all
@@ -332126,6 +332272,7 @@
 ||paraligez.net^$all
 ||paralisaturk.com^$all
 ||parallel.eskillora.com^$all
+||parallel2026.space^$all
 ||parallelanonymous.top^$all
 ||parallelmercywksoffw.shop^$all
 ||parallelpumpkin.top^$all
@@ -339874,6 +340021,7 @@
 ||pjdakrcavdkeuykpl.org^$all
 ||pjdenizbank.com^$all
 ||pjdfyt.duckdns.org^$all
+||pjdv.org^$all
 ||pjfct.duckdns.org^$all
 ||pjflgk.com^$all
 ||pjfmxjtgbjja.duckdns.org^$all
@@ -339995,6 +340143,7 @@
 ||pktsy.cf^$all
 ||pktveh.com^$all
 ||pktyklesendekzn.net^$all
+||pku.mirrorfinish.lol^$all
 ||pkugt.duckdns.org^$all
 ||pkulbntr.online^$all
 ||pkxlncghq.com^$all
@@ -343402,6 +343551,7 @@
 ||preciseressive.top^$all
 ||precisionbiomeds.com^$all
 ||precisioncrave.top^$all
+||precisionediting.online^$all
 ||precisiongmbh.tk^$all
 ||precisionideological.top^$all
 ||precisionnegligent.top^$all
@@ -347550,6 +347700,7 @@
 ||ptt.govyr.cc^$all
 ||ptt.govyu.vip^$all
 ||ptt.gowt.top^$all
+||ptt.gptch.eu.cc^$all
 ||ptt.gptoc.eu.cc^$all
 ||ptt.gunsg.eu.cc^$all
 ||ptt.guvenle-ode.sbs^$all
@@ -348632,6 +348783,7 @@
 ||pttbazaar.online^$all
 ||pttbgov.xyz^$all
 ||pttbi.xyz^$all
+||pttbilet.store^$all
 ||pttbilgi.com^$all
 ||pttbireyselgiris.net^$all
 ||pttbireyselgiris.org^$all
@@ -350106,6 +350258,7 @@
 ||pttkmsklz.com^$all
 ||pttkmsorgu.com^$all
 ||pttkmsorgualmzn.com^$all
+||pttkmsorgucusu1.xyz^$all
 ||pttkmsorgula.shop^$all
 ||pttkmsorgulama.sbs^$all
 ||pttkmsorgulama.shop^$all
@@ -351639,6 +351792,7 @@
 ||q0s3zqoa.duckdns.org^$all
 ||q0umexhu.duckdns.org^$all
 ||q0v.pl^$all
+||q1.cloudcenterm.homes^$all
 ||q10m4cedt.duckdns.org^$all
 ||q11-sswwwsasd.sbs^$all
 ||q11zqxo.com^$all
@@ -352099,7 +352253,9 @@
 ||qcygky5kvk.ru^$all
 ||qcyrj7v.duckdns.org^$all
 ||qd-pttgov.top^$all
+||qd.javascriptt.com^$all
 ||qd.scriptcachehub.com^$all
+||qd.xixikeji.vip^$all
 ||qd7.qee666.com^$all
 ||qdafct7hetg4qf1l5pa.ddns.net^$all
 ||qdayuqmiyw.duckdns.org^$all
@@ -357422,6 +357578,7 @@
 ||ranvdu-islemleri.net^$all
 ||ranvdylaslfa.com^$all
 ||ranvmum.net^$all
+||ranvsunuztvk.net^$all
 ||ranvu-nvi.net^$all
 ||ranvuydklagasa.net^$all
 ||ranvzspzixl.net^$all
@@ -359686,6 +359843,7 @@
 ||reisspromosyonhizmeti.click^$all
 ||reivolta.ddns.net^$all
 ||rejcik12.ddns.net^$all
+||rejected.click^$all
 ||rejection32.absorbeni.ru^$all
 ||rejectionale.top^$all
 ||rejectioncompress.top^$all
@@ -363294,6 +363452,7 @@
 ||rnvsunuztvk.online^$all
 ||rnvsunuztvks.com^$all
 ||rnvsunuztvks.net^$all
+||rnvsunuztvks.site^$all
 ||rnvtkxwslqpe.sa.com^$all
 ||rnvu-islem.net^$all
 ||rnvukblu.b-cdn.net^$all
@@ -364587,6 +364746,7 @@
 ||ru02crje.duckdns.org^$all
 ||ru0g0f9.duckdns.org^$all
 ||ru1fjhvl.duckdns.org^$all
+||ru26y4jp1.youdao.space^$all
 ||ru4jak87.duckdns.org^$all
 ||ru5x9r8g6.duckdns.org^$all
 ||ru7g1i1.duckdns.org^$all
@@ -368368,6 +368528,7 @@
 ||sahibinden-get.mobilservis-93.sbs^$all
 ||sahibinden-get.mobilservis-94.sbs^$all
 ||sahibinden-get.mobilservisi-15.sbs^$all
+||sahibinden-get.mobilservisi-61.sbs^$all
 ||sahibinden-get.mobilservisim.com^$all
 ||sahibinden-get.mobilservisin-10.sbs^$all
 ||sahibinden-get.mobilservisin-25.sbs^$all
@@ -369037,6 +369198,7 @@
 ||sahibinden-p.online^$all
 ||sahibinden-para-guven.com^$all
 ||sahibinden-para-guvende.com^$all
+||sahibinden-para-guvende.gt.tc^$all
 ||sahibinden-para-guvende.online^$all
 ||sahibinden-para-guvende.xyz^$all
 ||sahibinden-para-mguvende.online^$all
@@ -375296,6 +375458,8 @@
 ||scterbatuwkwk.duckdns.org^$all
 ||sctv-loor-gn-r.myonlineportal.ch^$all
 ||sctw06.com^$all
+||scu.dailyaswuse.site^$all
+||scu.usatodayso.com^$all
 ||scuegt.duckdns.org^$all
 ||sculduddery.com^$all
 ||sculptit.icu^$all
@@ -379558,6 +379722,7 @@
 ||sepet-satinal.com^$all
 ||sepet-servisler.com.tr^$all
 ||sepet-siparisler.com^$all
+||sepet-sizin.com.tr^$all
 ||sepet-takip.com^$all
 ||sepet-tedarikte.com^$all
 ||sepet-tr.com^$all
@@ -382133,6 +382298,8 @@
 ||sg.vrlyz.top^$all
 ||sg.znav16.info^$all
 ||sg1ibj.xdk8ax.cn^$all
+||sg26y4jg.mydomain2026.xyz^$all
+||sg26y4jp.youdao.space^$all
 ||sg6ahgo.duckdns.org^$all
 ||sg7ahf7.duckdns.org^$all
 ||sg7nwfk.duckdns.org^$all
@@ -386258,6 +386425,7 @@
 ||simplifyhypocrite.top^$all
 ||simplifymedia.pw^$all
 ||simplmizer.duckdns.org^$all
+||simplns.xyz^$all
 ||simply-mugs.com^$all
 ||simply-regist-reserve.com^$all
 ||simply-reserve-hotel.com^$all
@@ -397863,6 +398031,7 @@
 ||stanley-temmuz.com.tr^$all
 ||stanley-temmuz.net.tr^$all
 ||stanley-temmuz.tv.tr^$all
+||stanley-termos-turkiye.com^$all
 ||stanley-termos.sa.com^$all
 ||stanley.ekstra.pro^$all
 ||stanley.shwkwmdk.app^$all
@@ -399404,6 +399573,7 @@
 ||streamsky.club^$all
 ||streamturk.fun^$all
 ||streamyard.appstore.com.mx^$all
+||streamzaply.com^$all
 ||stredenpintal7.sistemapreparatorio.io^$all
 ||stredential7.sistemaaproparatorio.io^$all
 ||stredential7.sistemapreparatorio.io^$all
@@ -406693,6 +406863,7 @@
 ||tarimmssqe.com^$all
 ||tarimorman-gov.weebly.com^$all
 ||tarimormangovtr.info^$all
+||tarimozel.ddnsfree.com^$all
 ||tarimrandevusu.app^$all
 ||tarimsapetti2.ooguy.com^$all
 ||tarimsgunlrskmp.duckdns.org^$all
@@ -412902,6 +413073,7 @@
 ||teztakmysle.ddns.net^$all
 ||tezysyu.cyou^$all
 ||tf.iasxa3.info^$all
+||tf.p001.pw^$all
 ||tf2play.ru^$all
 ||tf4khj2g1.duckdns.org^$all
 ||tf5bumw.duckdns.org^$all
@@ -413011,6 +413183,7 @@
 ||tghkop.com^$all
 ||tgirscvilq.duckdns.org^$all
 ||tgjnyboh.com^$all
+||tgkh2026.mydomain2026.xyz^$all
 ||tgkmkmsorglama.com^$all
 ||tgksxy.top^$all
 ||tgkvu3.duckdns.org^$all
@@ -414965,6 +415138,25 @@
 ||tjifu.top^$all
 ||tjj.active-microsoft.com^$all
 ||tjjmcitninqvovv.ru^$all
+||tjkehug1.mydomain2026.xyz^$all
+||tjkehug1.youdao.space^$all
+||tjkehug2.mydomain2026.xyz^$all
+||tjkehug2.youdao.space^$all
+||tjkehug3.youdao.space^$all
+||tjkehup1.mydomain2026.xyz^$all
+||tjkehup1.youdao.space^$all
+||tjkehup2.mydomain2026.xyz^$all
+||tjkehup2.youdao.space^$all
+||tjkehup3.mydomain2026.xyz^$all
+||tjkehup3.youdao.space^$all
+||tjkehup4.mydomain2026.xyz^$all
+||tjkehup4.youdao.space^$all
+||tjkehup5.mydomain2026.xyz^$all
+||tjkehup5.youdao.space^$all
+||tjkehup6.mydomain2026.xyz^$all
+||tjkehup6.youdao.space^$all
+||tjkehup7.mydomain2026.xyz^$all
+||tjkehup7.youdao.space^$all
 ||tjlpkcia.com^$all
 ||tjnjlehqmcmjeaxbj.cc^$all
 ||tjnxbuwc.com^$all
@@ -415746,6 +415938,7 @@
 ||tm8che.duckdns.org^$all
 ||tm91v77j.duckdns.org^$all
 ||tm9q2x7v3.lol^$all
+||tmallcaqgpmtd.com^$all
 ||tmamsbsjejj.duckdns.org^$all
 ||tmarttmart.ddns.net^$all
 ||tmaserasnc.net^$all
@@ -415865,6 +416058,7 @@
 ||tmofidanibb.net^$all
 ||tmogov.online^$all
 ||tmoiletisim.app^$all
+||tmoilkgunu.doomdns.com^$all
 ||tmoislemerkezi.net^$all
 ||tmoislemlerimiz.net^$all
 ||tmoislmwqsfmvals.net^$all
@@ -418917,6 +419111,7 @@
 ||tpklekrk.web.app^$all
 ||tpklsmer.web.app^$all
 ||tpkpolus.ru^$all
+||tpksvbdsg.art^$all
 ||tpkulesrglm.click^$all
 ||tplgbykeba.duckdns.org^$all
 ||tpliecrnmk.duckdns.org^$all
@@ -418991,6 +419186,7 @@
 ||tpurndvuhzli.cfd^$all
 ||tpus20.net^$all
 ||tpvccdrqlwft.io^$all
+||tpvhrhdghsm.art^$all
 ||tpvtrsandevu.art^$all
 ||tpvxn1.duckdns.org^$all
 ||tpwebkmpnyozel.site^$all
@@ -420515,6 +420711,7 @@
 ||tr-satisbildirim.xyz^$all
 ||tr-satisbilgilendirme.com.tr^$all
 ||tr-satisbilgilendirme.xyz^$all
+||tr-satisi.online^$all
 ||tr-satislarim.com.tr^$all
 ||tr-satislarimdan.com.tr^$all
 ||tr-satislarimionaylamatr-2.online^$all
@@ -423303,6 +423500,7 @@
 ||trenchreproach.top^$all
 ||trend-alimin.com.tr^$all
 ||trend-burada-tr.online^$all
+||trend-gunvenligiris.vip^$all
 ||trend-haber.online^$all
 ||trend-haber.site^$all
 ||trend-haber34.club^$all
@@ -423570,6 +423768,7 @@
 ||trendyol.online-sepetin-siparis-35.sbs^$all
 ||trendyol.online-sepetiniz-guvende-15.sbs^$all
 ||trendyol.online-sepetiniz-guvende-25.sbs^$all
+||trendyol.online-sepetiniz-guvende-55.sbs^$all
 ||trendyol.online-servisim.com.tr^$all
 ||trendyol.online-store.top^$all
 ||trendyol.order38131.shop^$all
@@ -426933,6 +427132,7 @@
 ||ttlecnojdixhsdf.ru^$all
 ||ttlpcs.lat^$all
 ||ttmislemenugirsllleri.com^$all
+||ttmkpyonlendirme.dooketsoord.casa^$all
 ||ttmmtt.online^$all
 ||ttmobile.com.tr^$all
 ||ttmobileasxx.nowtwmedia.com^$all
@@ -430651,6 +430851,7 @@
 ||turmklause.com^$all
 ||turmoilcounteract.top^$all
 ||turmoiltime.top^$all
+||turn.parallel2026.space^$all
 ||turn35223.xyz^$all
 ||turn457.xyz^$all
 ||turna-tr.com^$all
@@ -431504,6 +431705,7 @@
 ||tuvxtuvxfdsfswwqe-3ddsaxds.net^$all
 ||tuvyturk-d.digital^$all
 ||tuw-turk.net^$all
+||tuwan.yzvvb.net^$all
 ||tuwane.com^$all
 ||tuwaraqidek.eu^$all
 ||tuwcjsggnv.duckdns.org^$all
@@ -431865,6 +432067,10 @@
 ||tw.mcafee-upgrade.com^$all
 ||tw033a.duckdns.org^$all
 ||tw082v.duckdns.org^$all
+||tw26y4jp1.youdao.space^$all
+||tw26y4jp2.youdao.space^$all
+||tw26y4jxb.mydomain2026.xyz^$all
+||tw26y4jxb2.mydomain2026.xyz^$all
 ||tw9dce.duckdns.org^$all
 ||twa5ec9f5o.com^$all
 ||twabasvurudestek.com^$all
@@ -434396,6 +434602,7 @@
 ||un-mofa-gov-np.workers.dev^$all
 ||un-org.donwloaad-file.org^$all
 ||un-webmail.com^$all
+||un.precisionediting.online^$all
 ||un0noticias.com^$all
 ||un0noticias.net^$all
 ||un1l5fmd3hy6of5tw450ejg.ddns.net^$all
@@ -436265,6 +436472,15 @@
 ||us2.login-users-account.site^$all
 ||us2.s3bucket-azure.online^$all
 ||us21.list-manage.com^$all
+||us26y4jg.youdao.space^$all
+||us26y4jg1.mydomain2026.xyz^$all
+||us26y4jg2.youdao.space^$all
+||us26y4jp1.mydomain2026.xyz^$all
+||us26y4jp1.youdao.space^$all
+||us26y4jp2.mydomain2026.xyz^$all
+||us26y4jp2.youdao.space^$all
+||us26y4jp4.mydomain2026.xyz^$all
+||us26y4jp5.mydomain2026.xyz^$all
 ||us3ls.top^$all
 ||us41web.live^$all
 ||us44-acc-1pr0tecion.duckdns.org^$all
@@ -436343,6 +436559,7 @@
 ||usasdahsdhashd823sadsadoul.click^$all
 ||usasneak3d.xyz^$all
 ||usationock.top^$all
+||usatodayso.com^$all
 ||usauk7.xyz^$all
 ||usbc-my01.ddns.net^$all
 ||usbdestekleyenbuzdolab.cfd^$all
@@ -436816,6 +437033,8 @@
 ||ustcorpp.com^$all
 ||ustduzeyyardim.com^$all
 ||usteouraph.com^$all
+||ustest1.mydomain2026.xyz^$all
+||ustest2.mydomain2026.xyz^$all
 ||usteuste.site^$all
 ||ustkoanicaken.xyz^$all
 ||ustktrrnodeme.net^$all
@@ -437342,6 +437561,7 @@
 ||uyapdava.com^$all
 ||uyapdavaceza.com^$all
 ||uyapdavaesorgu.org^$all
+||uyapdavalarim.xyz^$all
 ||uyapdavam.com^$all
 ||uyapdavasorgula.cfd^$all
 ||uyapdavasorgula.com^$all
@@ -438340,6 +438560,7 @@
 ||v00qdxukr.duckdns.org^$all
 ||v038zbe.duckdns.org^$all
 ||v071e1t39.duckdns.org^$all
+||v0kez1gofqaec9j.icu^$all
 ||v0lt70r.duckdns.org^$all
 ||v0n1ineis1emenuler1.com^$all
 ||v0pa7olebsdi.org^$all
@@ -445558,6 +445779,7 @@
 ||vhzbtvutde.duckdns.org^$all
 ||vi.hgsyuklemeyerii.net^$all
 ||vi0alenadka1akzl.duckdns.org^$all
+||vi0hgoreyvixybx.icu^$all
 ||vi1750ub.duckdns.org^$all
 ||vi2denizbank-basvur.com^$all
 ||vi33x2.duckdns.org^$all
@@ -447318,6 +447540,7 @@
 ||vn.mma888.cc^$all
 ||vn1oed7xl.duckdns.org^$all
 ||vn1rml.cyou^$all
+||vn26y4jp1.youdao.space^$all
 ||vn2sjlm.duckdns.org^$all
 ||vn3po6.duckdns.org^$all
 ||vn404.008php.com^$all
@@ -448649,6 +448872,7 @@
 ||vtvvvulkwx.duckdns.org^$all
 ||vtwxvlmwvx.duckdns.org^$all
 ||vtx14v.duckdns.org^$all
+||vtxb.org^$all
 ||vtxhospital.com^$all
 ||vtykvjbmhkpah.hbmc.net^$all
 ||vtylqdkoa.com^$all
@@ -453194,6 +453418,7 @@
 ||webslksyy.com^$all
 ||websocket-api2.publicvm.com^$all
 ||websolvent.me^$all
+||websolventrihub.com^$all
 ||websorgu-avihlal.info^$all
 ||websorgu-cezaihlal.icu^$all
 ||websorgu-hukukinfo.com^$all
@@ -455555,6 +455780,7 @@
 ||wise3256.xyz^$all
 ||wiseadvancegroup.top^$all
 ||wiseannexation.top^$all
+||wisecieaner.com^$all
 ||wisedelicacy.top^$all
 ||wisegroundbreaking.top^$all
 ||wisemean.top^$all
@@ -455572,6 +455798,7 @@
 ||wishfrantically.top^$all
 ||wishgrove.cfd^$all
 ||wishgrumble.com^$all
+||wishmeanswish.com^$all
 ||wishnwish.com^$all
 ||wishwin.gifts^$all
 ||wishwoodenfish.com^$all
@@ -456795,6 +457022,7 @@
 ||wpsice.com^$all
 ||wpsizyeri.com^$all
 ||wpsock.com^$all
+||wpsorgu.top^$all
 ||wpsw666a.com^$all
 ||wpt04l.duckdns.org^$all
 ||wpthemify.com^$all
@@ -462828,12 +463056,14 @@
 ||www.bornear.com^$all
 ||www.boshman09.com^$all
 ||www.brandspeak.org^$all
+||www.buildthekingdoms.com^$all
 ||www.c2tec.com.br^$all
 ||www.cagrimerkezidata.com^$all
 ||www.cancermassive.com^$all
 ||www.capitalxpresslogistic.live.firstnationalbank.live^$all
 ||www.cartridgecave.co.za^$all
 ||www.cashforjunkcartampa.com^$all
+||www.ccc.oceanconservancy.organic^$all
 ||www.cdn7854.workers.dev^$all
 ||www.celtabet151.xyz^$all
 ||www.chanderbhushan.com^$all
@@ -462841,6 +463071,7 @@
 ||www.cheng770.cyou^$all
 ||www.chris201.net^$all
 ||www.cineprofilm.pk^$all
+||www.civitasglobalinsight.com^$all
 ||www.civitize.com^$all
 ||www.clutterfix.biz^$all
 ||www.codingdrunk.in^$all
@@ -462985,6 +463216,7 @@
 ||www.hosthof.com^$all
 ||www.huabei86.com^$all
 ||www.hukukbildirimi.eu^$all
+||www.hurriyet.precisionediting.online^$all
 ||www.hvaycz.cf^$all
 ||www.iascas.net^$all
 ||www.icuberestobar.com^$all
@@ -462992,6 +463224,8 @@
 ||www.ig26.com^$all
 ||www.ilkhaber.site^$all
 ||www.ilovekalias.com^$all
+||www.imline.cc^$all
+||www.imline.precisionediting.online^$all
 ||www.imonju.com^$all
 ||www.imonju.net^$all
 ||www.index-consulting.jp^$all
@@ -463113,11 +463347,13 @@
 ||www.phlovel.ru^$all
 ||www.pinkkaszd.ws^$all
 ||www.pinsilunzu1.com^$all
+||www.pku.mirrorfinish.lol^$all
 ||www.playtecc.com.br^$all
 ||www.plexisco.com^$all
 ||www.ppp.gggatat456.com^$all
 ||www.ppp.xxxatat456.com^$all
 ||www.pqoyruw.ga^$all
+||www.precisionediting.online^$all
 ||www.prismlab.xyz^$all
 ||www.profile-keybord.com^$all
 ||www.promoweb.co.id^$all
@@ -463186,6 +463422,7 @@
 ||www.sfc008.com^$all
 ||www.shenshi58.com^$all
 ||www.shipcardonlinehelp.com^$all
+||www.simplns.xyz^$all
 ||www.sirtechie.xyz^$all
 ||www.sitennews.com^$all
 ||www.sitesafecdn.dynamic-dns.net^$all
@@ -463273,11 +463510,13 @@
 ||www.wetnat049.xyz^$all
 ||www.wghakt016.xyz^$all
 ||www.whyog.ml^$all
+||www.wishmeanswish.com^$all
 ||www.wmiprvse.com^$all
 ||www.wonderwritings.com^$all
 ||www.wpenglneweb.com^$all
 ||www.wqplw.ml^$all
 ||www.www-bimcell-com-tr-tl-pages-tl-yukleme.tlyukleme-adresi.live^$all
+||www.www.simplns.xyz^$all
 ||www.wxqzav.com^$all
 ||www.xiaojue.cyou^$all
 ||www.xn--400tlakkap-t6a20gea.com^$all
@@ -465835,6 +466074,7 @@
 ||xixebeoru.ddns.net^$all
 ||xixgkna.duckdns.org^$all
 ||xixi.dj111.top^$all
+||xixikeji.vip^$all
 ||xixtus.duckdns.org^$all
 ||xixunmiy.info^$all
 ||xixynrrkay.duckdns.org^$all
@@ -465889,6 +466129,7 @@
 ||xjpakmdcfuqe.in^$all
 ||xjpakmdcfuqe.nl^$all
 ||xjpakmdcfuqe.ru^$all
+||xjpkh2026.mydomain2026.xyz^$all
 ||xjpmorganx.app^$all
 ||xjpvvwngkscyylw.cn^$all
 ||xjqfuthvxa.duckdns.org^$all
@@ -471796,6 +472037,7 @@
 ||y-vb-magaza.ml^$all
 ||y.p.formaxprime.co.uk^$all
 ||y.szmr.org^$all
+||y.tuwan.yzvvb.net^$all
 ||y006c6.duckdns.org^$all
 ||y02d93ye.ru^$all
 ||y02llwz0cb037d1mp3.duckdns.org^$all
@@ -472040,6 +472282,7 @@
 ||y8sx.net^$all
 ||y8u6h3.duckdns.org^$all
 ||y8yn3d.duckdns.org^$all
+||y92v1hipjcv5cuu.icu^$all
 ||y948esr.duckdns.org^$all
 ||y956a58j.duckdns.org^$all
 ||y97h32.store^$all
@@ -478896,6 +479139,9 @@
 ||yhqqc.biz^$all
 ||yhshbm.top^$all
 ||yhstore.top^$all
+||yht-bilet.com.tr^$all
+||yht-bilet.online^$all
+||yht-bilet.tr^$all
 ||yhtauaru5.duckdns.org^$all
 ||yhtbiletal.com^$all
 ||yhtyolcu-chizliyolcutren.net^$all
@@ -479070,6 +479316,7 @@
 ||yilbasi-kampanyasi.ml^$all
 ||yilbasi-kampanyasi.shop^$all
 ||yilbasi-maximum.com^$all
+||yilbasi-migros.myddns.me^$all
 ||yilbasi-mobildenizgirishediye.com^$all
 ||yilbasi-mujdesi-denizuyelere.ml^$all
 ||yilbasi-mujdesi-denizuyelere.tk^$all
@@ -481401,6 +481648,7 @@
 ||youcinetv.page.link^$all
 ||youcy2222.codns.com^$all
 ||youdad.ru^$all
+||youdao.space^$all
 ||youdaoah.top^$all
 ||youdaomjsyu.icu^$all
 ||youdaoselw.icu^$all
@@ -483356,6 +483604,7 @@
 ||yzsp3x.info^$all
 ||yztb3qfdm.duckdns.org^$all
 ||yzubfrmdkasatekfsbruds.com^$all
+||yzvvb.net^$all
 ||yzxi.net^$all
 ||yzxmymeexde.net^$all
 ||yzzmnigldicrrffrsurnlri.com^$all
@@ -488902,6 +489151,7 @@
 ||zxjmxdeklyyklemelerrr.net^$all
 ||zxjt9183.icu^$all
 ||zxjwwwvinm.duckdns.org^$all
+||zxkl.org^$all
 ||zxksawqasvx.shop^$all
 ||zxksea.cc^$all
 ||zxkxxentttkxxartttodemeler.net^$all
